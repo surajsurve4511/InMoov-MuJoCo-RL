@@ -1,0 +1,19 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Training Artifacts, Checkpoints & Logs
+checkpoints/
+logs/
+*.zip
+*.mp4
+*.pt
+
+# IDE & OS
+.vscode/
+.idea/
+.env
+.env.*

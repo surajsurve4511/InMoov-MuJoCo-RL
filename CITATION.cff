@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use InMoov-MuJoCo-RL in your robotics research or humanoid control projects, please cite it using the metadata below."
+title: "InMoov-MuJoCo-RL: CPU-Optimized MuJoCo & PPO Reinforcement Learning for the InMoov Humanoid"
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Surve"
+    given-names: "Suraj Prakash"
+    alias: "surajsurve4511"
+repository-code: "https://github.com/surajsurve4511/InMoov-MuJoCo-RL"
+url: "https://github.com/surajsurve4511/InMoov-MuJoCo-RL"
+license: "AGPL-3.0-or-later"
+keywords:
+  - inmoov
+  - mujoco
+  - reinforcement-learning
+  - humanoid-robotics
+  - ppo
+  - stable-baselines3
+  - gymnasium
+  - cpu-rl
